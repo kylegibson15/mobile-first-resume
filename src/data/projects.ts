@@ -76,16 +76,16 @@ export const CASE_STUDIES: readonly CaseStudy[] = [
     slug: 'blue-origin',
     name: 'Blue Origin — Lunar Data, AI & Applications',
     status: 'CURRENT',
-    what: 'The platform my team built from scratch, which designs and simulates a lunar lander for ~300 systems engineers, plus the Claude agents that answer questions straight from its source of truth.',
+    what: 'The platform my team built from scratch, which designs and simulates a lunar lander and is used by every systems engineering team across the lunar program, plus the AI agents that answer questions straight from its source of truth.',
     hardPart:
-      'Engineers were working from scattered spreadsheet copies with no source of truth, and the copies were causing design errors. The replacement holds data classified as CUI, so every row needs access control, every change needs a permanent history, and NASA\'s penetration testers need a sandbox of their own, all without that bookkeeping becoming the bottleneck.',
+      'Engineers were working from scattered spreadsheet copies with no source of truth, and the copies were causing design errors. The replacement holds data classified as CUI, so access has to be controlled by role, every change needs a permanent history, and NASA\'s penetration testers need a sandbox of their own, all without that bookkeeping becoming the bottleneck.',
     decision:
       'One governed source of truth in AWS GovCloud, approved by Security and Export Control to manage CUI, on an event-driven architecture on Kubernetes so interdependent simulation jobs fan out instead of queueing behind each other. End-to-end simulation time fell by 40%.',
-    stack: ['Python', 'TypeScript', 'React', 'AWS GovCloud', 'Terraform', 'Kubernetes', 'DynamoDB', 'PostgreSQL', 'SQS/SNS', 'Datadog', 'Bedrock', 'MCP'],
+    stack: ['Python', 'TypeScript', 'React', 'AWS GovCloud', 'Terraform', 'Kubernetes', 'DynamoDB', 'PostgreSQL', 'SQS/SNS', 'Datadog', 'Unleash', 'MCP'],
     evidence: {
       kind: 'figures',
       source: 'Lead engineer, five-person team, 2024–present',
-      body: '~300 systems engineers · approved for CUI in GovCloud · 40% faster simulations · 2 production agents at 100% factual accuracy',
+      body: 'Every systems engineering team on the lunar program · approved for CUI in GovCloud · 40% faster simulations · MCP agent checked by a SQL-verified test suite',
     },
   },
   {
